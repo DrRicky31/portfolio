@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatti</title>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        function loadHeader() {
+            fetch('header.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('header-placeholder').innerHTML = data;
+                });
+        }
+        window.onload = loadHeader;
+    </script>
+</head>
+
+<body>
+    <div id="header-placeholder"></div>
+    <main>
+        <section class="project-details">
+            <h2>Informazioni di contatto</h2>
+            <p>Email: <a href="mailto:riccardofelici7@gmail.com">riccardofelici7@gmail.com</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/feliciriccardo/" target="_blank">Riccardo Felici</a></p>
+            <p>GitHub: <a href="https://github.com/DrRicky31/">DrRicky31</a>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Riccardo Felici</p>
+    </footer>
+</body>
+
+</html>
