@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizzazione delle Informazioni</title>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        function loadHeader() {
+            fetch('header.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('header-placeholder').innerHTML = data;
+                });
+        }
+        window.onload = loadHeader;
+    </script>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    <main>
+        <section class="project-details">
+            <h2>Visualizzazione delle Informazioni</h2>
+            <a href="project1-infovis/progetto1.html">
+                <img src="images/project1.jpg" alt="Progetto 1">
+            </a>
+            <p>L'obiettivo del primo progetto è visualizzare pesci e foglie che si muovono in uno spazio usando la libreria d3.js.</p>
+        </section>
+        <section class="project-details">
+            <a href="Disegnatore_alberi_force-directed/index3.html">
+                <img src="images/project2-infovis.jpg" alt="Progetto 2">
+            </a>
+            <p>Il secondo progetto ha l'obiettivo di realizzare un disegnatore di alberi con approccio force-directed che aggiunga i nodi in maniera incrementale.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Riccardo Felici</p>
+    </footer>
+</body>
+</html>
