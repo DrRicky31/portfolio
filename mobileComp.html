@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metal Jump</title>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        function loadHeader() {
+            fetch('header.html')
+                .then(response => response.text())
+                .then(data => {
+                    document.getElementById('header-placeholder').innerHTML = data;
+                });
+        }
+        window.onload = loadHeader;
+    </script>
+</head>
+<body>
+    <div id="header-placeholder"></div>
+    <main>
+        <section class="project-details">
+            <h2>Metal Jump</h2>
+            <!-- Integrazione del video YouTube -->
+            <iframe width="560" height="315" 
+            src="https://youtu.be/AOus5Dq2Tt8" 
+            title="YouTube video player" frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen></iframe>
+            
+            <p>Endless shooter game per dispositivi mobili, realizzato con Unity e C♯.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Riccardo Felici</p>
+    </footer>
+</body>
+</html>
