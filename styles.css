@@ -5,24 +5,32 @@
     box-sizing: border-box;
 }
 
-
-
-
-body {
+html, body {
+    height: 100%;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
     background-color: #f0f0f0;
     color: #333;
-    padding: 0; /* Rimosso padding */
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
 }
 
 header {
     background: linear-gradient(to right, #333, #666);
     color: #fff;
-    padding: 10px 0; /* Ridotto padding */
+    padding: 10px 0;
     text-align: center;
     border-bottom: 3px solid #e65602;
-    margin: 0; /* Rimosso il margine inferiore */
     margin-bottom: 2%;
 }
 
@@ -37,13 +45,13 @@ nav {
     background: #444;
     padding: 10px;
     border-radius: 5px;
-    margin: 0 0 10px 0; /* Ridotto margine inferiore */
+    margin-bottom: 10px;
 }
 
 nav ul {
     list-style: none;
     display: flex;
-    gap: 10px; /* Ridotto lo spazio tra gli elementi */
+    gap: 10px;
 }
 
 nav ul li {
@@ -87,9 +95,10 @@ nav ul li ul li a {
 }
 
 main {
-    max-width: 900px;
-    margin: 0 auto;
-    padding: 20px 10px; /* Ridotto padding */
+    min-width: 50%;
+    max-width: 60%;
+    margin: 20px auto; /* Imposta un margine per mantenere il contenuto centrato */
+    padding: 20px 10px;
     background-color: #fff;
     border-radius: 10px;
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
@@ -97,7 +106,7 @@ main {
 
 #home-description {
     text-align: center;
-    margin-bottom: 30px; /* Ridotto margine inferiore */
+    margin-bottom: 30px;
 }
 
 #home-description h2 {
@@ -108,7 +117,7 @@ main {
 #home-description p {
     font-size: 1.1em;
     color: #444;
-    margin-bottom: 15px; /* Ridotto margine inferiore */
+    margin-bottom: 15px;
 }
 
 .home-image {
@@ -118,14 +127,13 @@ main {
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
-/* Style for project sections */
 .project-details {
     text-align: center;
-    margin-bottom: 15px; /* Ridotto margine inferiore */
+    margin-bottom: 15px;
 }
 
 .project-details img {
-    max-width: 70%; /* Ridotta larghezza */
+    max-width: 70%;
     height: auto;
     border-radius: 10px;
     margin-top: 20px;
@@ -133,23 +141,23 @@ main {
 }
 
 footer {
+    width: 100%;
     text-align: center;
-    margin-top: 20px;
     padding: 10px 0;
     background: #333;
     color: #fff;
-    border: none;
+    margin-top: 7%; /* Mantiene il footer in basso */
+    border-top: 3px solid #e65602;
 }
 
 #contact-info {
     text-align: center;
     margin: 20px auto;
     max-width: 600px;
-    padding: 0; /* Rimosso padding */
 }
 
 #contact-info h2 {
-    margin-bottom: 15px; /* Ridotto margine inferiore */
+    margin-bottom: 15px;
     font-size: 2rem;
     color: #333;
 }
@@ -157,7 +165,7 @@ footer {
 #contact-info p {
     font-size: 1.2rem;
     color: #666;
-    margin-bottom: 15px; /* Ridotto margine inferiore */
+    margin-bottom: 15px;
 }
 
 #contact-info ul {
