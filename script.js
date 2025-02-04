@@ -12,5 +12,4 @@ document.addEventListener("DOMContentLoaded", function () {
 
 window.onload = function() {
     loadHeader();
-    loadFooter();
 };
