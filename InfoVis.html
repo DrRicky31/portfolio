@@ -5,16 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Force-Directed Tree Drawer</title>
     <link rel="stylesheet" href="styles.css">
-    <script>
-        function loadHeader() {
-            fetch('header.html')
-                .then(response => response.text())
-                .then(data => {
-                    document.getElementById('header-placeholder').innerHTML = data;
-                });
-        }
-        window.onload = loadHeader;
-    </script>
+    <link rel="icon" href="/images/favicon.png" sizes="192x192">
+    <link rel="icon" href="/images/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" href="/images/favicon-16x16.png" sizes="16x16">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <div class="wrapper">
@@ -37,7 +31,7 @@
             </section>
         </main>
     <footer>
-        <p>&copy; 2024 Riccardo Felici</p>
+        <p>&copy; <span id="year-placeholder"></span> Riccardo Felici</p>
     </footer>
 </body>
 </html>

@@ -5,16 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Metal Jump</title>
     <link rel="stylesheet" href="styles.css">
-    <script>
-        function loadHeader() {
-            fetch('header.html')
-                .then(response => response.text())
-                .then(data => {
-                    document.getElementById('header-placeholder').innerHTML = data;
-                });
-        }
-        window.onload = loadHeader;
-    </script>
+    <link rel="icon" href="/images/favicon.png" sizes="192x192">
+    <link rel="icon" href="/images/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" href="/images/favicon-16x16.png" sizes="16x16">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <div class="wrapper">
@@ -27,13 +21,12 @@
                     title="YouTube video player" frameborder="0" 
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
                     referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                
-                <p>Endless shooter game per dispositivi mobili, realizzato con Unity e C♯.</p>
+                <p>Metal Jump è un endless shooter game sviluppato in Unity con C#, ispirato al classico Metal Slug. Il giocatore controlla un soldato armato che deve sopravvivere a ondate infinite di nemici, colpendo gli obiettivi, salvando gli ostaggi e raccogliendo potenziamenti. Realizzato con una grafica pixel-art e con un gameplay frenetico che si velocizza con il passare del tempo. Metal Jump offre un'esperienza avvincente per dispositivi mobili.</p>
             </section>
         </main>
     </div>
     <footer>
-        <p>&copy; 2024 Riccardo Felici</p>
+        <p>&copy; <span id="year-placeholder"></span> Riccardo Felici</p>
     </footer>
 </body>
 </html>

@@ -11,22 +11,11 @@
     <!-- Opzionale: Aggiunta di favicon per altre dimensioni -->
     <link rel="icon" href="/images/favicon-32x32.png" sizes="32x32">
     <link rel="icon" href="/images/favicon-16x16.png" sizes="16x16">
-    <script>
-        function loadHeader() {
-            fetch('header.html')
-                .then(response => response.text())
-                .then(data => {
-                    document.getElementById('header-placeholder').innerHTML = data;
-                });
-        }
-        window.onload = loadHeader;
-    </script>
+    <script src="script.js" defer></script>
 </head>
-
 <body>
     <div class="wrapper">
         <div id="header-placeholder"></div>
-        <main>
             <section id="home-description">
                 <h2></h2>
                 <img src="images/foto.jpg" width="25%" alt="Immagine" class="home-image">
@@ -47,7 +36,7 @@
         </main>
     </div>
     <footer>
-        <p>&copy; 2024 Riccardo Felici</p>
+        <p>&copy; <span id="year-placeholder"></span> Riccardo Felici</p>
     </footer>
 </body>
 
