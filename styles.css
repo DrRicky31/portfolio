@@ -25,6 +25,10 @@ body {
     flex-direction: column;
 }
 
+.center {
+    text-align: center;
+}
+
 header {
     background: linear-gradient(to right, #333, #666);
     color: #fff;
