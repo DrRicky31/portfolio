@@ -97,7 +97,17 @@ nav ul li ul li a {
 main {
     min-width: 50%;
     max-width: 60%;
-    margin: 20px auto; /* Imposta un margine per mantenere il contenuto centrato */
+    margin: 20px auto;
+    padding: 20px 10px;
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+#projects-main {
+    min-width: 79%;
+    max-width: 80%;
+    margin: 20px auto;
     padding: 20px 10px;
     background-color: #fff;
     border-radius: 10px;
@@ -140,13 +150,66 @@ main {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
+#projects {
+    text-align: center;
+    margin: 40px auto;
+    max-width: 80%;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    justify-content: center;
+}
+
+.project-card {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s;
+    overflow: hidden; /* Nasconde il contenuto che supera i bordi */
+}
+
+.project-card:hover {
+    transform: scale(1.05);
+}
+
+.project-card img {
+    width: 100%; /* Larghezza al 100% del contenitore */
+    aspect-ratio: 16 / 9; /* Rapporto di aspetto 16:9 */
+    object-fit: cover; /* Copre l'area senza distorcere l'immagine */
+    border-radius: 8px;
+    display: block; /* Rimuove lo spazio sotto l'immagine */
+}
+
+.project-card h3 {
+    margin: 10px 0;
+    font-size: 1.4rem;
+    color: #333;
+}
+
+.project-card p {
+    font-size: 1rem;
+    color: #666;
+    margin: 10px 0;
+}
+
+a.project-card {
+    text-decoration: none; /* Rimuove la sottolineatura del link */
+    color: inherit; /* Mantiene il colore del testo originale */
+    display: block; /* Rende l'intera card cliccabile */
+}
+
 footer {
     width: 100%;
     text-align: center;
     padding: 10px 0;
     background: #333;
     color: #fff;
-    margin-top: 7%; /* Mantiene il footer in basso */
+    margin-top: 7%;
     border-top: 3px solid #e65602;
 }
 
