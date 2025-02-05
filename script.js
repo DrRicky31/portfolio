@@ -7,6 +7,26 @@ function loadHeader() {
 }
 
 document.addEventListener("DOMContentLoaded", function () {
+    function loadTextFromJSON(jsonFile, selectorAttribute) {
+        fetch(jsonFile)
+            .then(response => response.json())
+            .then(data => {
+                document.querySelectorAll(`[${selectorAttribute}]`).forEach(element => {
+                    const jsonPath = element.getAttribute(selectorAttribute);
+                    const value = jsonPath.split('.').reduce((obj, key) => obj && obj[key], data);
+                    if (value) {
+                        element.innerHTML = value; // Usa innerHTML se il testo può contenere link
+                    }
+                });
+            })
+            .catch(error => console.error("Errore nel caricamento del JSON:", error));
+    }
+
+    loadTextFromJSON("text.json", "data-json");
+});
+
+
+document.addEventListener("DOMContentLoaded", function () {
     document.getElementById("year-placeholder").textContent = new Date().getFullYear();
 });
 
