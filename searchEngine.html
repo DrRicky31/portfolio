@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Force-Directed Tree Drawer</title>
+    <title>Lucine Search Engine</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="icon" href="/images/favicon.png" sizes="192x192">
     <link rel="icon" href="/images/favicon-32x32.png" sizes="32x32">
@@ -22,16 +22,8 @@
                     <span>Maggiori dettagli sono disponibili su <a href="https://github.com/DrRicky31/Lucine-Search-engine">Github</a>.</span>
                 </p>
                 <br>
-                <p>
-                    Il sistema segue una pipeline ben definita che include:
-                    <ol>
-                        <li><b>Acquisizione e Parsing dei Dati</b> - I file JSON vengono letti, verificati e convertiti in oggetti utilizzabili. Da questi vengono estratti elementi chiave come tabelle, didascalie, note a piè di pagina e riferimenti testuali.</li>
-                        <li><b>Indicizzazione</b> – I dati estratti vengono elaborati tramite lo StandardAnalyzer di Lucene, che tokenizza il testo, rimuove stop words e crea un indice strutturato, separando campi come caption, footnotes e references.</li>
-                        <li><b>Ricerca e Querying</b> - Gli utenti possono inviare query specificando i campi su cui eseguire la ricerca (ad esempio, didascalie o riferimenti). Il sistema utilizza il motore di ricerca Lucene per restituire risultati ordinati in base alla pertinenza.</li>
-                        <li><b>Valutazione</b> – Il sistema è testato utilizzando metriche come <b>Mean Reciprocal Rank (MRR)</b> e <b>Normalized Discounted Cumulative Gain (NDCG)</b> per valutare la precisione e la rilevanza delle risposte.</li>
-                    </ol>
-                    Il progetto permette di effettuare ricerche efficienti su un corpus di documenti scientifici, restituendo tabelle ordinate in base alla pertinenza con la query dell’utente.
-                </p>
+                <p data-json="searchEngine.pipeline"></p>
+
             </section>
         </main>
     </div>
