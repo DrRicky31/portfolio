@@ -15,7 +15,7 @@ document.addEventListener("DOMContentLoaded", function () {
                     const jsonPath = element.getAttribute(selectorAttribute);
                     const value = jsonPath.split('.').reduce((obj, key) => obj && obj[key], data);
                     if (value) {
-                        element.innerHTML = value; // Usa innerHTML se il testo può contenere link
+                        element.innerHTML = value;
                     }
                 });
             })
@@ -23,8 +23,18 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
     loadTextFromJSON("text.json", "data-json");
-});
 
+    // Adatta altezza iframe per 16:9
+    function adjustIframeHeight() {
+        let iframe = document.getElementById("pdf-frame");
+        if (iframe) {
+            iframe.style.height = (iframe.offsetWidth * 12 / 16) + "px";
+        }
+    }
+
+    adjustIframeHeight();
+    window.onresize = adjustIframeHeight;
+});
 
 document.addEventListener("DOMContentLoaded", function () {
     document.getElementById("year-placeholder").textContent = new Date().getFullYear();
