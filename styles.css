@@ -19,6 +19,10 @@ body {
     min-height: 100vh;
 }
 
+ol{
+    padding-left: 3%;
+}
+
 .wrapper {
     flex: 1;
     display: flex;
