@@ -19,7 +19,7 @@ body {
     min-height: 100vh;
 }
 
-ol{
+ol {
     padding-left: 3%;
 }
 
@@ -178,7 +178,7 @@ main {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     text-align: left;
     transition: transform 0.3s;
-    overflow: hidden; /* Nasconde il contenuto che supera i bordi */
+    overflow: hidden;
 }
 
 .project-card:hover {
@@ -186,11 +186,11 @@ main {
 }
 
 .project-card img {
-    width: 100%; /* Larghezza al 100% del contenitore */
-    aspect-ratio: 16 / 9; /* Rapporto di aspetto 16:9 */
-    object-fit: cover; /* Copre l'area senza distorcere l'immagine */
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
     border-radius: 8px;
-    display: block; /* Rimuove lo spazio sotto l'immagine */
+    display: block;
 }
 
 .project-card h3 {
@@ -206,9 +206,9 @@ main {
 }
 
 a.project-card {
-    text-decoration: none; /* Rimuove la sottolineatura del link */
-    color: inherit; /* Mantiene il colore del testo originale */
-    display: block; /* Rende l'intera card cliccabile */
+    text-decoration: none;
+    color: inherit;
+    display: block;
 }
 
 footer {
@@ -256,4 +256,41 @@ footer {
 
 #contact-info a:hover {
     color: #e65602;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.contact-item {
+    text-align: center;
+    text-decoration: none; /* Rimuove la sottolineatura dei link */
+    color: inherit; /* Mantiene il colore del testo coerente */
+    cursor: pointer;
+}
+
+.contact-icon {
+    background-color: #333; /* Colore delle palle */
+    color: white;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 10px;
+    transition: background-color 0.3s;
+}
+
+.contact-icon:hover {
+    background-color: #555; /* Colore al passaggio del mouse */
+}
+
+.contact-text {
+    font-size: 16px;
+    color: #333;
 }
