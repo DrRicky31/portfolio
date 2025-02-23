@@ -377,7 +377,7 @@
                     <div class="content-holder">
                         <h6 class="title">Enviroment for the Introduction to Knowledge Graphs</h6>
                         <p class="post-details">
-                            <span>By: Riccardo Felici with Paolo Atzeni and Luigi Bellomarini</span>
+                            <span>By: Riccardo Felici with P. Atzeni and L. Bellomarini</span>
                         </p>
                         <p>
                             In recent years, the economic and industrial sectors have shown increasing interest in knowledge, which is used to manage large volumes of data and support business decision-making across various domains. This growing attention has facilitated the rise of automated logical reasoning aimed at generating new knowledge within databases, leading to the gradual development of the Knowledge Graph field. Consequently, large companies have pursued the goal of developing a specialized Enterprise Knowledge Graph to serve as the core of their business model. Given the diverse application areas, the widespread adoption of this technology has been significantly influenced by the development of an interactive guided application that enables a gradual interface with a real Knowledge Graph Management System.
@@ -405,7 +405,56 @@
                         <a href="assets/pdf/Fact_Checking.pdf" class="read-more" target="_blank">Read more <i class="ti-angle-double-right"></i></a>
                     </div>
                 </div><!-- end of blog wrapper -->
-
+                <div class="blog-card">
+                    <div class="content-holder">
+                        <h6 class="title">Force-Directed Tree Designer</h6>
+                        <p class="post-details">
+                            <span>By: Riccardo Felici, Alessio Marinucci</span>
+                        </p>
+                        <p>
+                            <b>Force-Directed Tree Designer</b> is an interactive web app developed with D3.js that generates dynamic and animated trees using a force-directed algorithm. Users can specify the maximum number of children per node and the tree depth, allowing them to create customized structures.                        </p>
+                        <p>
+                            The interface enables real-time navigation and manipulation of the tree, allowing users to drag both the entire graph and individual nodes for an intuitive and engaging interactive experience.                        </p>
+                        
+                        <a href="https://drricky31.github.io/Force-directed-Tree-Designer/" class="read-more" target="_blank">Launch app <i class="ti-angle-double-right"></i></a>
+                    </div>
+                </div><!-- end of blog wrapper -->
+                <div class="blog-card">
+                    <div class="content-holder">
+                        <h6 class="title">Metal Jump</h6>
+                        <p class="post-details">
+                            <span>By: Riccardo Felici</span>
+                        </p>
+                        <p>
+                            <b>Metal Jump</b> is an endless shooter game developed in Unity with C#, inspired by the classic Metal Slug. The player controls an armed soldier who must survive endless waves of enemies, take down targets, rescue hostages, and collect power-ups.
+                        <p>
+                            Featuring pixel-art graphics and fast-paced gameplay that intensifies over time, Metal Jump delivers a thrilling experience for mobile devices.
+                        </p>
+                        
+                        <a href="https://www.youtube.com/watch?v=AOus5Dq2Tt8" class="read-more" target="_blank">Watch trailer <i class="ti-angle-double-right"></i></a>
+                    </div>
+                </div><!-- end of blog wrapper -->
+                <div class="blog-card">
+                    <div class="content-holder">
+                        <h6 class="title">Data Integration</h6>
+                        <p class="post-details">
+                            <span>By: Riccardo Felici, Alessio Marinucci</span>
+                        </p>
+                        <p>
+                            The project focuses on integrating and reconciling enterprise data from heterogeneous sources, aiming to merge multiple datasets, align them to a mediated schema, and apply record linkage techniques to identify matching entities.
+                        <p>
+                            First, a mediated schema was created, collecting 50 common attributes across the datasets. Python was used for data extraction, while ChatGPT 4o assisted in standardization. The processed data was then stored and normalized in a tabular format. After defining the mediated schema, the original datasets were transformed and integrated into a consolidated dataset through cleaning and standardization operations.
+                        </p>
+                        <p>
+                            The record linkage process aimed to determine whether two entities represented the same company, relying on a ground-truth containing at least 100 manually verified company pairs. To optimize matching and reduce unnecessary comparisons, two blocking techniques were employed. The phonetic approach converted company names into phonetic identifiers, grouping them into clusters, while the embedding-based method used the <i>Paraphrase-MiniLM-L6</i> model to generate semantic vectors for companies, which were then clustered using DBSCAN.
+                        </p>
+                        <p>
+                            Following this step, pairwise matching was performed by calculating the similarity between entities within the same cluster, leveraging both traditional string-matching methods and <i>DeepMatcher</i>, a neural network-based framework. The results were compared against the ground-truth, showing that traditional pairwise matching yielded good results, while <i>DeepMatcher</i> achieved an <b>F1-score</b> of 0.884, with <b>precision</b> of 0.842 and <b>recall</b> of 0.932.
+                        </p>
+                        
+                        <a href="assets/pdf/Record Linkage.pdf" class="read-more" target="_blank">Read more <i class="ti-angle-double-right"></i></a>
+                    </div>
+                </div><!-- end of blog wrapper -->
             </div>
         </div>
     </section>
