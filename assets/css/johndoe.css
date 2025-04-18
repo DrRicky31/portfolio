@@ -11230,7 +11230,7 @@ p {
           transform: translate(-50%, -50%);
   width: 100%;
   height: 100%;
-  background: rgba(248, 92, 112, 0.8);
+  background: rgba(204, 112, 0, 0.8);
   display: -webkit-box;
   display: -webkit-flex;
   display: -ms-flexbox;
