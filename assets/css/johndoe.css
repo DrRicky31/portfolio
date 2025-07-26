@@ -168,7 +168,7 @@ a {
 }
 
 a:hover {
-  color: #f51330;
+  color: #e66a00;
   text-decoration: none;
 }
 
@@ -3232,7 +3232,7 @@ fieldset:disabled a.btn {
 
 .btn-outline-danger:not(:disabled):not(.disabled):active:focus, .btn-outline-danger:not(:disabled):not(.disabled).active:focus,
 .show > .btn-outline-danger.dropdown-toggle:focus {
-  box-shadow: 0 0 0 0.2rem rgba(248, 92, 112, 0.5);
+  box-shadow: 0 0 0 0.2rem rgba(204, 112, 0, 0.4);
 }
 
 .btn-outline-light {
@@ -11681,4 +11681,11 @@ pre .code {
   background: #cc7000;
   display: block;
   margin-top: 10px;
+}
+
+.post-details .authors {
+  font-style: italic;
+  font-weight: 300;
+  /*color: #6c757d; /* Grigio neutro */
+  font-size: 0.9rem;
 }
