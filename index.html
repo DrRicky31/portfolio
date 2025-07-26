@@ -53,9 +53,6 @@
                     <li class="nav-item">
                         <a href="#portfolio" class="nav-link">Portfolio</a>
                     </li>
-                    <li class="nav-item">
-                        <a href="#blog" class="nav-link">Projects Details</a>
-                    </li>
                     <li class="nav-item last-item">
                         <a href="#contact" class="nav-link">Contact</a>
                     </li>
@@ -134,14 +131,14 @@
                         <div class="card-body">
                             <h6 class="title text-danger">Sep 2019 - Mar 2023</h6>
                             <P>Bachelor's degree, Computer Engineering - University of RomaTre</P>
-                            <P class="subtitle">Acquired a broad knowledge of computer science and engineering, covering software development, algorithms, computer architecture, networking, and databases. Developed problem-solving and analytical thinking through various projects and coursework.</P>
+                            <P class="subtitle">Acquired a broad knowledge of computer science and engineering, covering software development, algorithms, computer architecture, networking, and database management.</P>
                             <hr>
                             <h6 class="title text-danger">Sep 2022 - Mar 2023</h6>
-                            <P>Applied IT Research Unit at Banca d’Italia - Internship</P>
+                            <P>Applied IT Research Unit at Banca d'Italia - Internship</P>
                             <hr>
                             <h6 class="title text-danger">Mar 2023 - Present</h6>
                             <P>Master's degree, Computer Data Engineering - University of RomaTre</P>
-                            <P class="subtitle">Specialized in Data Engineering, with a strong focus on Network Engineering and Machine Learning. Gained expertise in big data processing, cloud computing, cybersecurity, and AI-driven analytics. Worked on projects involving data pipelines, distributed systems, and secure network architectures.</P>
+                            <P class="subtitle">Specialized in Data Engineering, with a strong focus on Network Engineering and Machine Learning. Gained expertise in big data processing, cloud computing, and distributed systems.</P>
                             <hr>
                             <h6 class="title text-danger">Feb 2025 - Present</h6>
                             <P>Research Internship at Consiglio Nazionale delle Ricerche and University of RomaTre</P>
@@ -161,7 +158,7 @@
                         <div class="card-body">
                             <h6 class="title text-danger">2017</h6>
                             <P>Cultural Integration</P>
-                            <P class="subtitle">Cultural Integration with English Language Programme – Cultural exchange experience at St. Mary’s Academy, Carlow, Ireland.</P>
+                            <P class="subtitle">Cultural Integration with English Language Programme – Cultural exchange experience at St. Mary's Academy, Carlow, Ireland.</P>
                             <hr>
                             <h6 class="title text-danger">2018</h6>
                             <P>Media Art Festival HACKATHON </P>
@@ -237,229 +234,122 @@
         </div>
     </section>
 
-    <!-- Portfolio Section -->
-    <section class="section bg-custom-gray" id="portfolio">
+    <!-- Portfolio Section (ex Projects Details) -->
+    <section class="section" id="portfolio">
         <div class="container">
-            <h1 class="mb-5"><span class="text-danger">My</span> Portfolio</h1>
-            <div class="portfolio">
-                <div class="filters">
-                    <a href="#" data-filter=".new" class="active">
-                        All
-                    </a>
-                    <a href="#" data-filter=".research">
-                        Research
-                    </a>
-                    <a href="#" data-filter=".data">
-                        DataAnalysis
-                    </a>
-                    <a href="#" data-filter=".app">
-                        Applications
-                    </a>
+            <h2 class="mb-5"><span class="text-danger">My</span> Portfolio</h2>
+            
+            <!-- Filtri -->
+            <div class="portfolio-filters mb-5 text-center">
+                <button class="btn btn-outline-danger mx-2 filter-btn active" data-filter="all">All</button>
+                <button class="btn btn-outline-danger mx-2 filter-btn" data-filter="research">Research</button>
+                <button class="btn btn-outline-danger mx-2 filter-btn" data-filter="data-analysis">Data Analysis</button>
+                <button class="btn btn-outline-danger mx-2 filter-btn" data-filter="applications">Applications</button>
+            </div>
+
+            <div class="row" id="portfolio-container">
+
+                <div class="col-12 mb-4 portfolio-item research" data-category="research">
+                    <div class="blog-card">
+                        <div class="content-holder">
+                            <h6 class="title">Enviroment for the Introduction to Knowledge Graphs</h6>
+                            <p class="post-details">
+                                <span>By: Riccardo Felici with P. Atzeni and L. Bellomarini</span>
+                            </p>
+                            <p>
+                                In recent years, the economic and industrial sectors have shown increasing interest in knowledge, which is used to manage large volumes of data and support business decisions through advanced reasoning techniques.
+                            </p>
+                            <p>
+                                With this objective in mind, this work presents the <b>Vadalog Financial Playground</b>, a guided demonstration environment designed to experiment with knowledge inference and reasoning in the financial domain.
+                            </p>
+                            
+                            <a href="assets/pdf/Riccardo_Felici_s_Thesis.pdf" class="read-more" target="_blank">Read more <i class="ti-angle-double-right"></i></a>
+                        </div>
+                    </div>
                 </div>
-                <div class="portfolio-container"> 
-        
-                    <div class="col-md-6 col-lg-4 research new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/knowledgegraph.jpg" class="img-fluid" alt="knowledge">
-                            <div class="content-holder">
-                                <a class="img-popup" href="#"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">Enviroment for the Introduction to KG</h6>
-                                    <p class="subtitle">Development of an interactive guided environment for the introduction to Knowledge Graphs and Automated Reasoning.</p>
-                                </div>
-                            </div>   
-                        </div>             
-                    </div>
-                    <div class="col-md-6 col-lg-4 research new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/factchecking.jpg" class="img-fluid" alt="factchecking">
-                            <div class="content-holder">
-                                <a class="img-popup" href="#"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">Fact-Checking on X</h6>
-                                    <p class="subtitle">Machine Learning model for recognition and analysis of fake news on X (Twitter).</p>
-                                </div>
-                            </div>   
-                        </div>             
-                    </div>
-                    <div class="col-md-6 col-lg-4 app new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/project2-infovis.jpg" class="img-fluid" alt="Designer">
-                            <div class="content-holder">
-                                <a class="img-popup" href="#"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">Force-Directed Tree Designer</h6>
-                                    <p class="subtitle">Force-directed Tree Designer web app made with D3.js framework.</p>
-                                </div>
-                            </div>   
-                        </div>             
-                    </div>
-                    <div class="col-md-6 col-lg-4 app new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/metajump.jpg" class="img-fluid" alt="metaljump">
-                            <div class="content-holder">
-                                <a class="img-popup" href="#"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">Metal Jump</h6>
-                                    <p class="subtitle">Endless shooter game for mobile devices, made with Unity and C♯.</p>
-                                </div>
-                            </div>   
-                        </div>             
-                    </div>
-                    <div class="col-md-6 col-lg-4 data new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/dataIntegration.jpg" class="img-fluid" alt="data integration">
-                            <div class="content-holder">
-                                <a class="img-popup" href="#"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">Data Integration</h6>
-                                    <p class="subtitle">Entity matching and data integration for company datasets using schema alignment, phonetic and embedding-based blocking, and deep learning-based pairwise matching.</p>
-                                </div>
-                            </div>   
-                        </div>             
-                    </div>
-                    <div class="col-md-6 col-lg-4 data new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/mapreduce.jpg" class="img-fluid" alt="map reduce">
-                            <div class="content-holder">
-                                <a class="img-popup" href="#"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">Big Data: Stock Analysis</h6>
-                                    <p class="subtitle">Analysis of historical stock prices using various Big Data methods such as MapReduce and Spark.</p>
-                                </div>
-                            </div>   
-                        </div>             
-                    </div>
-                    <div class="col-md-6 col-lg-4 data new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/lucine.jpg" class="img-fluid" alt="Lucine">
-                            <div class="content-holder">
-                                <a class="img-popup" href="#"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">Apache Lucine - Search Engine</h6>
-                                    <p class="subtitle">Search engine for indexing tables in HTML format contained in JSON documents using the Apache Lucine framework.</p>
-                                </div>
-                            </div>   
-                        </div>             
-                    </div>
-                    <div class="col-md-6 col-lg-4 data new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/scraping.png" class="img-fluid" alt="scraping">
-                            <div class="content-holder">
-                                <a class="img-popup" href="#"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">ArXiv Tables Scraper</h6>
-                                    <p class="subtitle">Python script to automatically extract documents from arXiv.org.</p>
-                                </div>
-                            </div>   
-                        </div>             
-                    </div>
-                    <div class="col-md-6 col-lg-4 data new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/claimExtractor.png" class="img-fluid" alt="claimExtractor">
-                            <div class="content-holder">
-                                <a class="img-popup" href="#"></a>                           
-                                <div class="text-holder">
-                                    <h6 class="title">Claim Extractor</h6>
-                                    <p class="subtitle">Script to automatically extracts structured claims from HTML tables, using LLM models for identification and alignment.</p>
-                                </div>
-                            </div>   
-                        </div>             
-                    </div>
 
-                </div> 
-            </div>  
-        </div>            
-    </section>
-    <!-- End of portfolio section -->
+                <div class="col-12 mb-4 portfolio-item research" data-category="research">
+                    <div class="blog-card">
+                        <div class="content-holder">
+                            <h6 class="title">Fact-Checking on X</h6>
+                            <p class="post-details">
+                                <span>By: Riccardo Felici, Alessio Marinucci</span>
+                            </p>
+                            <p>
+                                Online disinformation has become one of the major concerns in recent years and was further emphasized during the COVID-19 pandemic. Social media platforms, such as Twitter (now X), have become fertile ground for the spread of fake news.
+                            </p>
+                            <p>
+                                Various transformer-based classifiers are trained to detect these textual features and identify potential correlations using the conditional distributions of the labels given the input text.
+                            </p>
+                            
+                            <a href="assets/pdf/Fact_Checking.pdf" class="read-more" target="_blank">Read more <i class="ti-angle-double-right"></i></a>
+                        </div>
+                    </div>
+                </div>
 
-    <section class="section" id="blog">
-        <div class="container">
-            <h2 class="mb-5">Projects <span class="text-danger">Details</span></h2>
-            <div class="row">
+                <div class="col-12 mb-4 portfolio-item applications" data-category="applications">
+                    <div class="blog-card">
+                        <div class="content-holder">
+                            <h6 class="title">Force-Directed Tree Designer</h6>
+                            <p class="post-details">
+                                <span>By: Riccardo Felici, Alessio Marinucci</span>
+                            </p>
+                            <p>
+                                <b>Force-Directed Tree Designer</b> is an interactive web app developed with D3.js that generates dynamic and animated trees using a force-directed algorithm. Users can create custom tree structures by adding, removing, or modifying nodes and edges.
+                            </p>
+                            <p>
+                                The interface enables real-time navigation and manipulation of the tree, allowing users to drag both the entire graph and individual nodes for an intuitive and engaging experience.
+                            </p>
+                            
+                            <a href="https://drricky31.github.io/Force-directed-Tree-Designer/" class="read-more" target="_blank">Launch app <i class="ti-angle-double-right"></i></a>
+                        </div>
+                    </div>
+                </div>
 
-                <div class="blog-card">
-                    <div class="content-holder">
-                        <h6 class="title">Enviroment for the Introduction to Knowledge Graphs</h6>
-                        <p class="post-details">
-                            <span>By: Riccardo Felici with P. Atzeni and L. Bellomarini</span>
-                        </p>
-                        <p>
-                            In recent years, the economic and industrial sectors have shown increasing interest in knowledge, which is used to manage large volumes of data and support business decision-making across various domains. This growing attention has facilitated the rise of automated logical reasoning aimed at generating new knowledge within databases, leading to the gradual development of the Knowledge Graph field. Consequently, large companies have pursued the goal of developing a specialized Enterprise Knowledge Graph to serve as the core of their business model. Given the diverse application areas, the widespread adoption of this technology has been significantly influenced by the development of an interactive guided application that enables a gradual interface with a real Knowledge Graph Management System.
-                        </p>
-                        <p>
-                            With this objective in mind, this work presents the <b>Vadalog Financial Playground</b>, a guided demonstration environment designed to experiment with knowledge inference in an extensional data structure by analyzing examples of financial scenarios. The Playground showcases the capabilities of the Vadalog System, a well-known Knowledge Graph Management System, and the Vadalog Knowledge Representation and Reasoning language for constructing logical rules.
-                        </p>
-                        
-                        <a href="assets/pdf/Riccardo_Felici_s_Thesis.pdf" class="read-more" target="_blank">Read more <i class="ti-angle-double-right"></i></a>
+                <div class="col-12 mb-4 portfolio-item applications" data-category="applications">
+                    <div class="blog-card">
+                        <div class="content-holder">
+                            <h6 class="title">Metal Jump</h6>
+                            <p class="post-details">
+                                <span>By: Riccardo Felici</span>
+                            </p>
+                            <p>
+                                <b>Metal Jump</b> is an endless shooter game developed in Unity with C#, inspired by the classic Metal Slug. The player controls an armed soldier who must survive endless waves of enemies in a fast-paced, action-packed environment.
+                            </p>
+                            <p>
+                                Featuring pixel-art graphics and fast-paced gameplay that intensifies over time, Metal Jump delivers a thrilling experience for mobile devices.
+                            </p>
+                            
+                            <a href="https://www.youtube.com/watch?v=AOus5Dq2Tt8" class="read-more" target="_blank">Watch trailer <i class="ti-angle-double-right"></i></a>
+                        </div>
                     </div>
-                </div><!-- end of blog wrapper -->
-                <div class="blog-card">
-                    <div class="content-holder">
-                        <h6 class="title">Fact-Checking on X</h6>
-                        <p class="post-details">
-                            <span>By: Riccardo Felici, Alessio Marinucci</span>
-                        </p>
-                        <p>
-                            Online disinformation has become one of the major concerns in recent years and was further emphasized during the COVID-19 pandemic. Social media platforms, such as Twitter, can serve as channels for spreading online disinformation. To better understand the dissemination of these fake news, we analyze the correlations between the following textual features of tweets: sentiment, political bias, and truthfulness.
-                        </p>
-                        <p>
-                            Various transformer-based classifiers are trained to detect these textual features and identify potential correlations using the conditional distributions of the labels. Our results show how tweets reflect global political trends and, in particular, how the most misleading ones could have negative impacts on public opinion.
-                        </p>
-                        
-                        <a href="assets/pdf/Fact_Checking.pdf" class="read-more" target="_blank">Read more <i class="ti-angle-double-right"></i></a>
+                </div>
+
+                <div class="col-12 mb-4 portfolio-item data-analysis" data-category="data-analysis">
+                    <div class="blog-card">
+                        <div class="content-holder">
+                            <h6 class="title">Data Integration</h6>
+                            <p class="post-details">
+                                <span>By: Riccardo Felici, Alessio Marinucci</span>
+                            </p>
+                            <p>
+                                The project focuses on integrating and reconciling enterprise data from heterogeneous sources, aiming to merge multiple datasets, align them to a mediated schema, and identify matching entities through advanced record linkage techniques.
+                            </p>
+                            <p>
+                                First, a mediated schema was created, collecting 50 common attributes across the datasets. Python was used for data extraction, while ChatGPT 4o assisted in standardizing attribute names and values.
+                            </p>
+                            <p>
+                                The record linkage process aimed to determine whether two entities represented the same company, relying on a ground-truth containing at least 100 manually verified correspondences.
+                            </p>
+                            <p>
+                                Following this step, pairwise matching was performed by calculating the similarity between entities within the same cluster, leveraging both traditional string-matching algorithms and advanced deep learning models.
+                            </p>
+                            
+                            <a href="assets/pdf/Record Linkage.pdf" class="read-more" target="_blank">Read more <i class="ti-angle-double-right"></i></a>
+                        </div>
                     </div>
-                </div><!-- end of blog wrapper -->
-                <div class="blog-card">
-                    <div class="content-holder">
-                        <h6 class="title">Force-Directed Tree Designer</h6>
-                        <p class="post-details">
-                            <span>By: Riccardo Felici, Alessio Marinucci</span>
-                        </p>
-                        <p>
-                            <b>Force-Directed Tree Designer</b> is an interactive web app developed with D3.js that generates dynamic and animated trees using a force-directed algorithm. Users can specify the maximum number of children per node and the tree depth, allowing them to create customized structures.                        </p>
-                        <p>
-                            The interface enables real-time navigation and manipulation of the tree, allowing users to drag both the entire graph and individual nodes for an intuitive and engaging interactive experience.                        </p>
-                        
-                        <a href="https://drricky31.github.io/Force-directed-Tree-Designer/" class="read-more" target="_blank">Launch app <i class="ti-angle-double-right"></i></a>
-                    </div>
-                </div><!-- end of blog wrapper -->
-                <div class="blog-card">
-                    <div class="content-holder">
-                        <h6 class="title">Metal Jump</h6>
-                        <p class="post-details">
-                            <span>By: Riccardo Felici</span>
-                        </p>
-                        <p>
-                            <b>Metal Jump</b> is an endless shooter game developed in Unity with C#, inspired by the classic Metal Slug. The player controls an armed soldier who must survive endless waves of enemies, take down targets, rescue hostages, and collect power-ups.
-                        <p>
-                            Featuring pixel-art graphics and fast-paced gameplay that intensifies over time, Metal Jump delivers a thrilling experience for mobile devices.
-                        </p>
-                        
-                        <a href="https://www.youtube.com/watch?v=AOus5Dq2Tt8" class="read-more" target="_blank">Watch trailer <i class="ti-angle-double-right"></i></a>
-                    </div>
-                </div><!-- end of blog wrapper -->
-                <div class="blog-card">
-                    <div class="content-holder">
-                        <h6 class="title">Data Integration</h6>
-                        <p class="post-details">
-                            <span>By: Riccardo Felici, Alessio Marinucci</span>
-                        </p>
-                        <p>
-                            The project focuses on integrating and reconciling enterprise data from heterogeneous sources, aiming to merge multiple datasets, align them to a mediated schema, and apply record linkage techniques to identify matching entities.
-                        <p>
-                            First, a mediated schema was created, collecting 50 common attributes across the datasets. Python was used for data extraction, while ChatGPT 4o assisted in standardization. The processed data was then stored and normalized in a tabular format. After defining the mediated schema, the original datasets were transformed and integrated into a consolidated dataset through cleaning and standardization operations.
-                        </p>
-                        <p>
-                            The record linkage process aimed to determine whether two entities represented the same company, relying on a ground-truth containing at least 100 manually verified company pairs. To optimize matching and reduce unnecessary comparisons, two blocking techniques were employed. The phonetic approach converted company names into phonetic identifiers, grouping them into clusters, while the embedding-based method used the <i>Paraphrase-MiniLM-L6</i> model to generate semantic vectors for companies, which were then clustered using DBSCAN.
-                        </p>
-                        <p>
-                            Following this step, pairwise matching was performed by calculating the similarity between entities within the same cluster, leveraging both traditional string-matching methods and <i>DeepMatcher</i>, a neural network-based framework. The results were compared against the ground-truth, showing that traditional pairwise matching yielded good results, while <i>DeepMatcher</i> achieved an <b>F1-score</b> of 0.884, with <b>precision</b> of 0.842 and <b>recall</b> of 0.932.
-                        </p>
-                        
-                        <a href="assets/pdf/Record Linkage.pdf" class="read-more" target="_blank">Read more <i class="ti-angle-double-right"></i></a>
-                    </div>
-                </div><!-- end of blog wrapper -->
+                </div>
+
             </div>
         </div>
     </section>
@@ -508,6 +398,28 @@
     
     <!-- JohnDoe js -->
     <script src="assets/js/johndoe.js"></script>
+
+    <!-- Portfolio Filter Script -->
+    <script>
+        $(document).ready(function() {
+            // Gestione filtri portfolio
+            $('.filter-btn').click(function() {
+                // Rimuovi classe active da tutti i bottoni
+                $('.filter-btn').removeClass('active');
+                // Aggiungi classe active al bottone cliccato
+                $(this).addClass('active');
+                
+                var filterValue = $(this).data('filter');
+                
+                if (filterValue === 'all') {
+                    $('.portfolio-item').fadeIn(300);
+                } else {
+                    $('.portfolio-item').hide();
+                    $('.portfolio-item[data-category="' + filterValue + '"]').fadeIn(300);
+                }
+            });
+        });
+    </script>
 
 </body>
 </html>
