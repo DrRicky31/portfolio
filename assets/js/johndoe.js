@@ -31,28 +31,60 @@ $(document).ready(function(){
     });
 });
 
-// protfolio filters
+// portfolio filters for the new structure
+$(document).ready(function() {
+    // Initial setup - show all projects
+    $('.blog-card').show();
+    
+    // Filter functionality
+    $('.filters a').click(function(e) {
+        e.preventDefault();
+        
+        // Remove active class from all filter links and add to clicked one
+        $('.filters .active').removeClass('active');
+        $(this).addClass('active');
+        
+        // Get the filter category
+        var filterCategory = $(this).attr('data-filter');
+        
+        // Hide all blog cards first
+        $('.blog-card').hide();
+        
+        // Show cards based on filter
+        if (filterCategory === 'all') {
+            $('.blog-card').show();
+        } else {
+            $('.blog-card[data-category="' + filterCategory + '"]').show();
+        }
+        
+        return false;
+    });
+});
+
+// protfolio filters (legacy - keeping for any existing functionality)
 $(window).on("load", function() {
     var t = $(".portfolio-container");
-    t.isotope({
-        filter: ".new",
-        animationOptions: {
-            duration: 750,
-            easing: "linear",
-            queue: !1
-        }
-    }), $(".filters a").click(function() {
-        $(".filters .active").removeClass("active"), $(this).addClass("active");
-        var i = $(this).attr("data-filter");
-        return t.isotope({
-            filter: i,
+    if (t.length > 0) {
+        t.isotope({
+            filter: ".new",
             animationOptions: {
                 duration: 750,
                 easing: "linear",
                 queue: !1
             }
-        }), !1
-    });
+        }), $(".filters a").click(function() {
+            $(".filters .active").removeClass("active"), $(this).addClass("active");
+            var i = $(this).attr("data-filter");
+            return t.isotope({
+                filter: i,
+                animationOptions: {
+                    duration: 750,
+                    easing: "linear",
+                    queue: !1
+                }
+            }), !1
+        });
+    }
 });
 
 
