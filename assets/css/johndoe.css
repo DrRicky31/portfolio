@@ -11689,3 +11689,10 @@ pre .code {
   /*color: #6c757d; /* Grigio neutro */
   font-size: 0.9rem;
 }
+
+.read-more.disabled {
+    pointer-events: none; /* disabilita il click */
+    cursor: default;      /* cambia il cursore da mano a default */
+    opacity: 0.7;         /* opzionale: leggermente sbiadito per indicare inaccessibilità */
+    text-decoration: none; /* opzionale: rimuove sottolineatura se presente */
+}
