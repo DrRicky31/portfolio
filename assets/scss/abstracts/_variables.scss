@@ -28,16 +28,16 @@ $grays: map-merge((
   "900": $gray-900
 ), $grays);
 
-$blue:    #79A9F5;
-$indigo:  #C45F90;
-$purple:  #A16AE8;
-$pink:    #FC8BC0;
-$red:     #F85C70;
-$orange:  #FF8882;
-$yellow:  #FAD02C;
-$green:   #A3C14A;
-$teal:    #20c997;
-$cyan:    #47D8E0;
+$blue:    #0ea5e9;
+$indigo:  #6366f1;
+$purple:  #8b5cf6;
+$pink:    #ec4899;
+$red:     #f43f5e;
+$orange:  #f59e0b;
+$yellow:  #eab308;
+$green:   #10b981;
+$teal:    #14b8a6;
+$cyan:    #06b6d4;
 
 $colors: ();
 $colors: map-merge((
@@ -57,14 +57,14 @@ $colors: map-merge((
 ), $colors);
 
 
-$primary:       $red;
+$primary:       $blue;
 $secondary:     $gray-600;
 $success:       $green;
 $info:          $cyan;
 $warning:       $orange;
 $danger:        $red;
 $light:         $gray-100;
-$dark:          $gray-800;
+$dark:          $gray-900;
 
 $theme-colors: ();
 // stylelint-disable-next-line scss/dollar-variable-default
@@ -87,13 +87,13 @@ $theme-colors: map-merge(
 // Fonts
 //
 // Font, line-height, and color for body text, headings, and more.
-@import url('https://fonts.googleapis.com/css?family=Source+Sans+Pro:200,200i,300,300i,400,400i,600,600i,700,700i,900,900i&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap');
 
 // stylelint-disable value-keyword-case
-$font-family-sans-serif:      'Source Sans Pro', sans-serif;
+$font-family-sans-serif:      'Inter', sans-serif;
 $font-family-monospace:       SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 $font-family-base:            $font-family-sans-serif;
-$headings-font-family:        'Dosis', sans-serif;
+$headings-font-family:        'Outfit', sans-serif;
 // stylelint-enable value-keyword-case
 
 

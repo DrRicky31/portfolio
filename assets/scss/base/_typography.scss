@@ -1,44 +1,55 @@
 body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
 }
+
 /* typography */
 p {
-	font-size: calc(13px + (14 - 13) * ((100vw - 300px) / (1300 - 300)));
-	opacity: .8;
-	color: #444;
+	font-size: 1rem;
+	line-height: 1.7;
+	color: $gray-700;
 } 
 
 .title {
-	font-size: calc(15px + (20 - 15) * ((100vw - 300px) / (1300 - 300)));
+	font-family: $headings-font-family;
+    font-weight: 700;
+    letter-spacing: -0.01em;
 }
 
 .icon-md {
-    font-size: 22px;
+    font-size: 1.5rem;
 }
 
 .icon-lg {
-    font-size: 30px;
+    font-size: 2rem;
 }
 
 .icon-xl {
-	font-size: 65px;
+	font-size: 4rem;
 }
 
 .info {
     li {
-        padding-bottom: 8px;
+        padding-bottom: 12px;
+        display: flex;
+        align-items: center;
     }
     span {
         font-weight: 600;
-        font-size: 14px;
-        color: $gray-800;
+        font-size: 0.9rem;
+        color: $gray-900;
+        min-width: 100px;
+        display: inline-block;
     }
     color: $gray-600;
-    font-size: 14px;
+    font-size: 0.95rem;
 }
 
 .line {
     display: block;
-    width: 25px;
-    height: 1.5px;
+    width: 40px;
+    height: 3px;
     background-color: $primary;
+    border-radius: 2px;
+    margin-bottom: 2rem;
 }
